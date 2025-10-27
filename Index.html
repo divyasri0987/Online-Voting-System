@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Online Voting System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🗳 Online Voting System</h1>
+
+    <div id="voting-section">
+      <h2>Vote for Your Favorite Candidate</h2>
+      <div class="candidates">
+        <!-- Candidate A -->
+        <div class="card" title="Candidate A - Marketing Expert">
+          <img src="images/candidateA.jpg" alt="Candidate A" class="candidate-img">
+          <h3>Candidate A</h3>
+          <button onclick="vote('A')">Vote</button>
+        </div>
+        <!-- Candidate B -->
+        <div class="card" title="Candidate B - Software Developer">
+          <img src="images/candidateB.jpg" alt="Candidate B" class="candidate-img">
+          <h3>Candidate B</h3>
+          <button onclick="vote('B')">Vote</button>
+        </div>
+        <!-- Candidate C -->
+        <div class="card" title="Candidate C - UI/UX Designer">
+          <img src="images/candidateC.jpg" alt="Candidate C" class="candidate-img">
+          <h3>Candidate C</h3>
+          <button onclick="vote('C')">Vote</button>
+        </div>
+        <!-- Candidate D -->
+        <div class="card" title="Candidate D - Data Analyst">
+          <img src="images/candidateD.jpg" alt="Candidate D" class="candidate-img">
+          <h3>Candidate D</h3>
+          <button onclick="vote('D')">Vote</button>
+        </div>
+        <!-- Candidate E -->
+        <div class="card" title="Candidate E - HR Specialist">
+          <img src="images/candidateE.jpg" alt="Candidate E" class="candidate-img">
+          <h3>Candidate E</h3>
+          <button onclick="vote('E')">Vote</button>
+        </div>
+        <!-- Candidate F -->
+        <div class="card" title="Candidate F - Project Manager">
+          <img src="images/candidateF.jpg" alt="Candidate F" class="candidate-img">
+          <h3>Candidate F</h3>
+          <button onclick="vote('F')">Vote</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="result-section" class="hidden">
+      <h2>Live Results</h2>
+      <div id="results-container"></div>
+      <button onclick="resetVotes()" class="reset-btn">🔄 Reset Votes (Admin)</button>
+    </div>
+  </div>
+
+  <!-- Confetti Library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
